@@ -1,5 +1,5 @@
 ## หมายเหต !!!!!!!
-## ย้ายที่อยู่โฟลเดอร์ครับ Lab หน้าเดี๋ยวแก้วิธี load data ใหม่ให้ครับ 
+## ย้ายที่อยู่โฟลเดอร์ครับ Lab หน้าเดี๋ยวแก้วิธี load data ใหม่ให้ครับ Desktop\ML\Machine-Learning-Course\Ml_Lab_2\results\result.csv
 ## 70 Ai 30 มือสด
 
 
