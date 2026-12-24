@@ -1,0 +1,8 @@
+**/result.csv
+*.txt
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+venv/
+.ipynb_checkpoints/
