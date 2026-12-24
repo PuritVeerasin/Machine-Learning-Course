@@ -47,16 +47,15 @@ flowchart LR
 ## 📁 โครงสร้างโปรเจกต์
 
 ```text
-Machine-Learning-Course/
-└── Ml_Lab_2/
-    ├── load_data.py        # โหลดและ Clean ข้อมูล (Auto Path ด้วย os) -> results/ClearResult.csv
-    ├── preprocess.py       # เตรียมและปรับสเกลข้อมูล
-    ├── kmeans_model.py     # StandardScaler, หาค่า k (Elbow/Silhouette), K-Means และ PCA
-    ├── evaluation.py       # วาดกราฟ EDA รายสัปดาห์ และ Jointplot ความสัมพันธ์ตัวแปร
-    ├── plot_result.py      # สร้างกราฟผลลัพธ์ทั้งหมด -> figures/*.png
-    ├── run.py              # ไฟล์หลักสำหรับรันทุกขั้นตอน
-    ├── results/            # เก็บไฟล์ผลลัพธ์ (.csv)
-    └── figures/            # เก็บไฟล์รูปกราฟ (.png)
+ML-02 Data Preprocessing/
+├── load_data.py        # โหลดและ Clean ข้อมูล (Auto Path ด้วย os) -> results/ClearResult.csv
+├── preprocess.py       # เตรียมและปรับสเกลข้อมูล
+├── kmeans_model.py     # StandardScaler, หาค่า k (Elbow/Silhouette), K-Means และ PCA
+├── evaluation.py       # วาดกราฟ EDA รายสัปดาห์ และ Jointplot ความสัมพันธ์ตัวแปร
+├── plot_result.py      # สร้างกราฟผลลัพธ์ทั้งหมด -> figures/*.png
+├── run.py              # ไฟล์หลักสำหรับรันทุกขั้นตอน
+├── results/            # เก็บไฟล์ผลลัพธ์ (.csv)
+└── figures/            # เก็บไฟล์รูปกราฟ (.png)
 ```
 
 ---
@@ -65,12 +64,12 @@ Machine-Learning-Course/
 
 ```bash
 git clone [https://github.com/PuritVeerasin/Machine-Learning-Course.git](https://github.com/PuritVeerasin/Machine-Learning-Course.git)
-cd Machine-Learning-Course/Ml_Lab_2
+cd "Machine-Learning-Course/ML-02 Data Preprocessing"
 pip install pandas numpy scikit-learn matplotlib seaborn
 python run.py
 ```
 
-*วางไฟล์ข้อมูลดิบ `result.csv` ไว้ที่ `Ml_Lab_2/results/result.csv` ก่อนรัน (ไม่ถูกอัปโหลดขึ้น GitHub เนื่องจากขนาดเกิน 100 MB) จากนั้นทุกสคริปต์จะหาโฟลเดอร์ `results/` และ `figures/` ให้เองอัตโนมัติผ่านโมดูล `os`*
+*วางไฟล์ข้อมูลดิบ `result.csv` ไว้ที่ `results/result.csv` ก่อนรัน (ไม่ถูกอัปโหลดขึ้น GitHub เนื่องจากขนาดเกิน 100 MB) จากนั้นทุกสคริปต์จะหาโฟลเดอร์ `results/` และ `figures/` ให้เองอัตโนมัติผ่านโมดูล `os`*
 
 ---
 
@@ -78,9 +77,9 @@ python run.py
 
 | Elbow Method & Silhouette Score | K-Means Clusters (PCA 2D) |
 | :---: | :---: |
-| ![Elbow](Ml_Lab_2/figures/3_elbow_silhouette.png) | ![PCA](Ml_Lab_2/figures/4_cluster_pca.png) |
+| ![Elbow](figures/3_elbow_silhouette.png) | ![PCA](figures/4_cluster_pca.png) |
 
-### สรุปพฤติกรรมแต่ละกลุ่ม (`Ml_Lab_2/results/cluster_profile.csv`)
+### สรุปพฤติกรรมแต่ละกลุ่ม (`results/cluster_profile.csv`)
 
 | Cluster | พฤติกรรมการใช้ไฟ | Active Power เฉลี่ย (kW) | Intensity เฉลี่ย (A) | จำนวนชั่วโมง |
 | :---: | :--- | :---: | :---: | :---: |
